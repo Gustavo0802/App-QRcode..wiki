@@ -1,9 +1,8 @@
 REQUISITOS
 
  RF1: Enviar comando para o equipamento.
-      
-O celular vai enviar comandos de consultas de dados para o servidor que por sua vez receberá dados da placa sendo 
-esses dados: data de fabricação, tipo de madeira e teor alcoólico.
+      O celular vai enviar comandos de consultas de dados para o servidor que por sua vez receberá dados da placa sendo 
+      esses dados: data de fabricação, tipo de madeira e teor alcoólico.
 
 
 
