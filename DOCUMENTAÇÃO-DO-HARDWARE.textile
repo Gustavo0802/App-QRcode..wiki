@@ -7,6 +7,11 @@ O NodeMCU é uma plataforma open source da família ESP8266 criado para ser util
 
 *Características Do NodeMCU*
 
+
+!https://smhttp-ssl-71122.nexcesscdn.net/media/catalog/product/cache/2/thumbnail/450x450/9df78eab33525d08d6e5fb8d27136e95/f/o/foto1_5.jpg!
+
+
+
 – Processador ESP8266-12E
 – Arquitetura RISC de 32 bits
 – Processador pode operar em 80MHz / 160MHz
@@ -25,3 +30,27 @@ O NodeMCU é uma plataforma open source da família ESP8266 criado para ser util
 – Compatível com a IDE do Arduino
 – Compatível com módulos e sensores utilizados no Arduino
 
+
+
+*APLICAÇÕES DO ESP8266*
+
+!https://i0.wp.com/portal.vidadesilicio.com.br/wp-content/uploads/2017/06/Internet-of-Things-01.png?w=400&ssl=1!
+
+
+
+*Automação residencial.
+*Rede de sensores.
+*Robótica.
+*Comunicação Wireless entre MCU’s (Micro controller Unit).
+*Aplicativos e Paginas WEB para controle geral.
+*Monitoramento de Informações remotamente.
+
+
+
+
+
+*Diagrama De Mapeamento De Pinos Da Placa*
+
+ 
+
+!http://www.ifuturetech.org/ifuture/uploads/2017/07/AMICA-NODEMCU-ESP8266-LUA-CP2102-WIFI-DEVELOPMENT-MODULE-IOT-gujarat.png!
