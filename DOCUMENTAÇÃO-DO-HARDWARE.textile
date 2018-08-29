@@ -4,6 +4,7 @@
 
 O NodeMCU é uma plataforma open source da família ESP8266 criado para ser utilizado no desenvolvimento de projetos ioT. Esta placa foi iniciada em 2014 e é bem interessante, pois ao contrário de alguns módulos desta família que necessitam de um conversor USB serial externo para que haja troca de informações entre computador e o módulo, o NodeMCU já vem com um conversor USB serial integrado. Esta plataforma é composta basicamente por um chip controlador (ESP8266 ESP-12E), uma porta micro USB para alimentação e programação, conversor USB serial integrado e já possui WiFi nativo.
 
+
 *Características Do NodeMCU*
 
 – Processador ESP8266-12E
@@ -23,3 +24,4 @@ O NodeMCU é uma plataforma open source da família ESP8266 criado para ser util
 – Programável via USB ou WiFi (OTA)
 – Compatível com a IDE do Arduino
 – Compatível com módulos e sensores utilizados no Arduino
+
